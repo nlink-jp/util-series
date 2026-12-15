@@ -184,3 +184,6 @@
 [submodule "mermaid-to-png"]
 	path = mermaid-to-png
 	url = https://github.com/nlink-jp/mermaid-to-png.git
+[submodule "bucket-mcp"]
+	path = bucket-mcp
+	url = https://github.com/nlink-jp/bucket-mcp.git

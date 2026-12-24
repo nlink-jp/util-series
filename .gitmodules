@@ -187,3 +187,6 @@
 [submodule "bucket-mcp"]
 	path = bucket-mcp
 	url = https://github.com/nlink-jp/bucket-mcp.git
+[submodule "nagent-worker-gui"]
+	path = nagent-worker-gui
+	url = https://github.com/nlink-jp/nagent-worker-gui.git
